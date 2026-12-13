@@ -1,12 +1,25 @@
 # Assistente Acadêmico com IA
 
-[![Validação de formatação](https://github.com/giovana18037-beep/trabalho_SL/actions/workflows/validacao.yml/badge.svg)](https://github.com/giovana18037-beep/trabalho_SL/actions/workflows/validacao.yml)
+[![Validação de formatação](https://github.com/giovana18037-beep/assistente-academico-ia/actions/workflows/validacao.yml/badge.svg)](https://github.com/giovana18037-beep/assistente-academico-ia/actions/workflows/validacao.yml)
 
 Chat em Python em que o aluno tira dúvidas sobre **notas, faltas, planos de ensino e PPC**.
 O modelo **GPT-OSS 20B** (`openai/gpt-oss-20b`), rodando no **Groq**, responde consultando uma base de dados acadêmica
 fictícia em JSON, por meio de *function calling*.
 
-Trabalho da disciplina de Software Livre.
+Trabalho da Unidade 3 da disciplina de Software Livre (Tecnologia em Análise e
+Desenvolvimento de Sistemas — IFFar). Como não tenho TCC, o professor autorizou usar este
+projeto no lugar do material do TCC.
+
+## Autoria
+
+- Autoria: giovana18037-beep
+- Orientação: não se aplica (projeto da disciplina, sem orientador)
+
+## Situação
+
+Versão 1.0.0 concluída e publicada (veja a aba Releases). O chat funciona na web e no
+terminal, consultando uma base de dados fictícia. Possíveis próximos passos: autenticação
+real dos alunos e integração com uma base de dados da instituição.
 
 ## Funcionalidades
 
@@ -59,8 +72,8 @@ Requisitos: Python 3.10 ou mais novo e uma chave gratuita do Groq
 ([console.groq.com/keys](https://console.groq.com/keys)).
 
 ```bash
-git clone https://github.com/giovana18037-beep/trabalho_SL.git
-cd trabalho_SL
+git clone https://github.com/giovana18037-beep/assistente-academico-ia.git
+cd assistente-academico-ia
 python -m venv .venv
 source .venv/bin/activate        # Windows (Git Bash): source .venv/Scripts/activate
 pip install -r requirements.txt
@@ -110,6 +123,7 @@ Essas mesmas verificações, mais a validação dos arquivos JSON, rodam na GitH
 
 Os dados de `data/` são fictícios e servem apenas para demonstração.
 
-## Licença
+## Direitos de uso
 
-Distribuído sob a licença MIT. Veja [LICENSE](LICENSE).
+Distribuído sob a licença MIT: o código pode ser usado, copiado, modificado e
+redistribuído, desde que o aviso de copyright e a licença sejam mantidos. Veja [LICENSE](LICENSE).
