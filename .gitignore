@@ -13,6 +13,9 @@ env/
 # Segredos (chave do Groq)
 .env
 
+# Conversas salvas dos alunos
+conversas/
+
 # Ferramentas
 .pytest_cache/
 .ruff_cache/

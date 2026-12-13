@@ -16,6 +16,7 @@ Trabalho da disciplina de Software Livre.
 - Plano de ensino de cada disciplina (ementa, conteúdo, avaliação e bibliografia)
 - Regras do PPC: aprovação, recuperação, estágio, TCC, atividades complementares e grade
 - Interface web (Streamlit) com login simulado e interface de terminal
+- Conversa salva por aluno: ao voltar, o chat continua de onde parou
 
 ## Arquitetura
 
@@ -44,6 +45,7 @@ A matrícula vem da sessão (login), nunca do modelo: o aluno só consegue ver o
 ├── assistente/
 │   ├── repositorio.py                # leitura da base e cálculos (média, frequência)
 │   ├── ferramentas.py                # funções expostas ao modelo (function calling)
+│   ├── conversas.py                  # salva o histórico de cada aluno
 │   └── agente.py                     # ciclo de conversa com o Groq
 ├── data/                             # base de dados fictícia (JSON)
 ├── tests/                            # testes com pytest
@@ -76,6 +78,9 @@ Interface de terminal:
 ```bash
 python cli.py --matricula 2023001
 ```
+
+As conversas ficam salvas em `conversas/<matricula>.json` (pasta fora do Git). Para começar
+de novo, use o botão **Apagar conversa** na web ou `python cli.py --matricula 2023001 --nova`.
 
 Para usar outro modelo do Groq com suporte a ferramentas (por exemplo `openai/gpt-oss-120b`),
 altere `GROQ_MODEL` no `.env`.
