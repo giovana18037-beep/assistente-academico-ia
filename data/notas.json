@@ -1,0 +1,37 @@
+[
+  {
+    "matricula": "2023001",
+    "disciplina": "INF101",
+    "notas": { "P1": 5.0, "P2": null, "Trabalho": 7.0 }
+  },
+  {
+    "matricula": "2023001",
+    "disciplina": "INF103",
+    "notas": { "P1": 8.0, "P2": 7.5, "Trabalho": 9.0 }
+  },
+  {
+    "matricula": "2023001",
+    "disciplina": "INF104",
+    "notas": { "P1": 9.0, "P2": null, "Trabalho": null }
+  },
+  {
+    "matricula": "2023002",
+    "disciplina": "INF102",
+    "notas": { "P1": 7.0, "P2": 6.5, "Trabalho": 8.0 }
+  },
+  {
+    "matricula": "2023002",
+    "disciplina": "INF104",
+    "notas": { "P1": 6.0, "P2": null, "Trabalho": 8.5 }
+  },
+  {
+    "matricula": "2022015",
+    "disciplina": "INF101",
+    "notas": { "P1": 7.0, "P2": 6.0, "Trabalho": 8.0 }
+  },
+  {
+    "matricula": "2022015",
+    "disciplina": "INF103",
+    "notas": { "P1": 4.0, "P2": 5.0, "Trabalho": 4.5 }
+  }
+]

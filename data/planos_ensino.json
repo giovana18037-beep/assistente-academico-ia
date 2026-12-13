@@ -1,0 +1,99 @@
+{
+  "INF101": {
+    "nome": "Processamento de Imagens",
+    "professor": "Profa. Helena Costa",
+    "carga_horaria": 60,
+    "aulas_total": 30,
+    "horario": "Segunda e quarta, 08:30-10:10",
+    "ementa": "Fundamentos de imagens digitais. Operações pontuais e de vizinhança. Filtragem espacial e no domínio da frequência. Segmentação, morfologia matemática e descrição de regiões.",
+    "conteudo": [
+      "Formação e representação de imagens digitais",
+      "Histograma, equalização e operações pontuais",
+      "Convolução e filtragem espacial",
+      "Transformada de Fourier e filtragem em frequência",
+      "Detecção de bordas e segmentação",
+      "Morfologia matemática",
+      "Descritores de forma e textura"
+    ],
+    "avaliacao": {
+      "pesos": { "P1": 0.35, "P2": 0.35, "Trabalho": 0.3 },
+      "descricao": "Duas provas escritas e um trabalho prático de implementação em Python."
+    },
+    "bibliografia": [
+      "GONZALEZ, R. C.; WOODS, R. E. Processamento Digital de Imagens. 3. ed. Pearson, 2010.",
+      "SZELISKI, R. Computer Vision: Algorithms and Applications. 2. ed. Springer, 2022."
+    ]
+  },
+  "INF102": {
+    "nome": "Técnicas de Construção de Programas",
+    "professor": "Prof. Marcos Ribeiro",
+    "carga_horaria": 60,
+    "aulas_total": 30,
+    "horario": "Terça e quinta, 10:30-12:10",
+    "ementa": "Qualidade de código, modularização e orientação a objetos. Testes automatizados, refatoração, padrões de projeto e controle de versão.",
+    "conteudo": [
+      "Princípios de código limpo e modularização",
+      "Orientação a objetos e princípios SOLID",
+      "Testes unitários e desenvolvimento guiado por testes",
+      "Refatoração",
+      "Padrões de projeto",
+      "Controle de versão com Git"
+    ],
+    "avaliacao": {
+      "pesos": { "P1": 0.3, "P2": 0.3, "Trabalho": 0.4 },
+      "descricao": "Duas provas e um projeto em equipe entregue em etapas."
+    },
+    "bibliografia": [
+      "MARTIN, R. C. Código Limpo. Alta Books, 2009.",
+      "FOWLER, M. Refatoração. 2. ed. Novatec, 2020."
+    ]
+  },
+  "INF103": {
+    "nome": "Otimização Combinatória",
+    "professor": "Prof. Ricardo Alves",
+    "carga_horaria": 60,
+    "aulas_total": 30,
+    "horario": "Segunda e quarta, 13:30-15:10",
+    "ementa": "Problemas de otimização combinatória. Programação linear e inteira. Algoritmos exatos, heurísticas e meta-heurísticas.",
+    "conteudo": [
+      "Modelagem de problemas de otimização",
+      "Programação linear e método simplex",
+      "Programação inteira e branch-and-bound",
+      "Problemas em grafos: caminhos, fluxos e emparelhamentos",
+      "Heurísticas construtivas e busca local",
+      "Meta-heurísticas: busca tabu, GRASP e algoritmos genéticos"
+    ],
+    "avaliacao": {
+      "pesos": { "P1": 0.4, "P2": 0.4, "Trabalho": 0.2 },
+      "descricao": "Duas provas e um trabalho de implementação de uma meta-heurística."
+    },
+    "bibliografia": [
+      "WOLSEY, L. A. Integer Programming. 2. ed. Wiley, 2020.",
+      "PAPADIMITRIOU, C. H.; STEIGLITZ, K. Combinatorial Optimization. Dover, 1998."
+    ]
+  },
+  "INF104": {
+    "nome": "Software Livre",
+    "professor": "Profa. Juliana Prado",
+    "carga_horaria": 60,
+    "aulas_total": 30,
+    "horario": "Sexta, 08:30-12:10",
+    "ementa": "História e filosofia do software livre. Licenças. Modelos de desenvolvimento colaborativo. Ferramentas de colaboração, integração contínua e comunidades.",
+    "conteudo": [
+      "História do software livre e do código aberto",
+      "Licenças: GPL, LGPL, MIT, Apache e Creative Commons",
+      "Desenvolvimento colaborativo com Git e GitHub",
+      "Issues, pull requests e revisão de código",
+      "Integração contínua com GitHub Actions",
+      "Comunidades, governança e sustentabilidade de projetos"
+    ],
+    "avaliacao": {
+      "pesos": { "P1": 0.3, "P2": 0.3, "Trabalho": 0.4 },
+      "descricao": "Duas provas e um trabalho publicado no GitHub, avaliado pelo uso de issues, commits, pull requests e releases."
+    },
+    "bibliografia": [
+      "RAYMOND, E. S. A Catedral e o Bazar. 1999.",
+      "FOGEL, K. Producing Open Source Software. 2. ed. O'Reilly, 2017."
+    ]
+  }
+}

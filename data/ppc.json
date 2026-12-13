@@ -1,0 +1,38 @@
+{
+  "curso": "Ciência da Computação",
+  "duracao_semestres": 8,
+  "carga_horaria_total": 3200,
+  "regras_aprovacao": {
+    "media_aprovacao": 6.0,
+    "frequencia_minima": 0.75,
+    "media_minima_exame": 3.0,
+    "media_final_exame": 5.0,
+    "descricao": "O aluno é aprovado com média igual ou superior a 6,0 e frequência mínima de 75%. Com média entre 3,0 e 5,9 e frequência suficiente, faz o exame de recuperação; nesse caso a média final é a média aritmética entre a média do semestre e a nota do exame, e é preciso alcançar 5,0. Com média abaixo de 3,0 o aluno é reprovado por nota. Com frequência abaixo de 75% o aluno é reprovado por falta, independentemente das notas, e não tem direito ao exame."
+  },
+  "estagio": {
+    "obrigatorio": true,
+    "carga_horaria": 300,
+    "semestre_minimo": 5,
+    "descricao": "O estágio curricular obrigatório tem 300 horas e pode ser feito a partir do 5º semestre, com termo de compromisso assinado pela empresa, pelo aluno e pela coordenação. O relatório final é avaliado pelo professor orientador."
+  },
+  "tcc": {
+    "creditos": 8,
+    "disciplinas": ["TCC I", "TCC II"],
+    "pre_requisito": "Ter concluído 70% da carga horária do curso.",
+    "descricao": "O TCC é feito em duas etapas: em TCC I o aluno apresenta a proposta, e em TCC II desenvolve o trabalho e o defende diante de uma banca de três avaliadores."
+  },
+  "atividades_complementares": {
+    "carga_horaria": 200,
+    "descricao": "São exigidas 200 horas de atividades complementares, como monitoria, iniciação científica, cursos, eventos e projetos de extensão. Cada categoria pode contar no máximo 80 horas."
+  },
+  "grade_curricular": {
+    "1": ["Algoritmos e Programação", "Cálculo I", "Matemática Discreta", "Introdução à Computação"],
+    "2": ["Estruturas de Dados", "Cálculo II", "Álgebra Linear", "Circuitos Digitais"],
+    "3": ["Classificação e Pesquisa de Dados", "Arquitetura de Computadores", "Probabilidade e Estatística", "Teoria da Computação"],
+    "4": ["Técnicas de Construção de Programas", "Banco de Dados", "Sistemas Operacionais", "Software Livre"],
+    "5": ["Processamento de Imagens", "Redes de Computadores", "Engenharia de Software", "Compiladores"],
+    "6": ["Otimização Combinatória", "Inteligência Artificial", "Computação Gráfica", "Eletiva"],
+    "7": ["TCC I", "Sistemas Distribuídos", "Eletiva", "Eletiva"],
+    "8": ["TCC II", "Eletiva", "Eletiva"]
+  }
+}
