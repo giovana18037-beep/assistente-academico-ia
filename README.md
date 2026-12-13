@@ -3,7 +3,7 @@
 [![Validação de formatação](https://github.com/giovana18037-beep/trabalho_SL/actions/workflows/validacao.yml/badge.svg)](https://github.com/giovana18037-beep/trabalho_SL/actions/workflows/validacao.yml)
 
 Chat em Python em que o aluno tira dúvidas sobre **notas, faltas, planos de ensino e PPC**.
-Um modelo **Llama** rodando no **Groq** responde consultando uma base de dados acadêmica
+O modelo **GPT-OSS 20B** (`openai/gpt-oss-20b`), rodando no **Groq**, responde consultando uma base de dados acadêmica
 fictícia em JSON, por meio de *function calling*.
 
 Trabalho da disciplina de Software Livre.
@@ -20,7 +20,7 @@ Trabalho da disciplina de Software Livre.
 ## Arquitetura
 
 ```
-Aluno ──> app.py / cli.py ──> AgenteAcademico ──> Groq (Llama)
+Aluno ──> app.py / cli.py ──> AgenteAcademico ──> Groq (GPT-OSS 20B)
                                     │   ▲
                        tool calls   ▼   │  resultados em JSON
                               ferramentas.py
@@ -29,7 +29,7 @@ Aluno ──> app.py / cli.py ──> AgenteAcademico ──> Groq (Llama)
 ```
 
 1. O aluno faz uma pergunta na interface.
-2. O agente envia a pergunta ao Llama no Groq, junto com a descrição das ferramentas.
+2. O agente envia a pergunta ao modelo no Groq, junto com a descrição das ferramentas.
 3. Quando o modelo pede uma ferramenta (por exemplo `consultar_notas`), o agente executa a
    consulta no repositório e devolve o resultado ao modelo.
 4. O modelo escreve a resposta final em português.
@@ -77,7 +77,8 @@ Interface de terminal:
 python cli.py --matricula 2023001
 ```
 
-Para usar outro modelo Llama do Groq, altere `GROQ_MODEL` no `.env`.
+Para usar outro modelo do Groq com suporte a ferramentas (por exemplo `openai/gpt-oss-120b`),
+altere `GROQ_MODEL` no `.env`.
 
 ## Alunos de exemplo
 
