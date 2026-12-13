@@ -1,0 +1,9 @@
+[
+  { "matricula": "2023001", "disciplina": "INF101", "faltas": 3, "aulas_dadas": 20 },
+  { "matricula": "2023001", "disciplina": "INF103", "faltas": 1, "aulas_dadas": 30 },
+  { "matricula": "2023001", "disciplina": "INF104", "faltas": 2, "aulas_dadas": 18 },
+  { "matricula": "2023002", "disciplina": "INF102", "faltas": 9, "aulas_dadas": 26 },
+  { "matricula": "2023002", "disciplina": "INF104", "faltas": 4, "aulas_dadas": 18 },
+  { "matricula": "2022015", "disciplina": "INF101", "faltas": 2, "aulas_dadas": 30 },
+  { "matricula": "2022015", "disciplina": "INF103", "faltas": 5, "aulas_dadas": 30 }
+]

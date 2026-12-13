@@ -1,0 +1,23 @@
+[
+  {
+    "matricula": "2023001",
+    "nome": "Ana Souza",
+    "curso": "Ciência da Computação",
+    "semestre": 5,
+    "disciplinas": ["INF101", "INF103", "INF104"]
+  },
+  {
+    "matricula": "2023002",
+    "nome": "Bruno Lima",
+    "curso": "Ciência da Computação",
+    "semestre": 4,
+    "disciplinas": ["INF102", "INF104"]
+  },
+  {
+    "matricula": "2022015",
+    "nome": "Carla Mendes",
+    "curso": "Ciência da Computação",
+    "semestre": 7,
+    "disciplinas": ["INF101", "INF103"]
+  }
+]
